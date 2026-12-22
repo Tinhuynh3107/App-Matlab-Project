@@ -10,23 +10,24 @@ Toàn bộ các tệp mã nguồn cần được đặt **cùng một thư mục
 
 ```text
 PhuongPhapTinh_MATLAB/
-├── PhuongPhapTinhApp.m      # Tệp chạy chính (Khởi tạo giao diện 6 tab)
-├── chia_doi.m               # Thuật toán tìm nghiệm bằng phương pháp Chia đôi
-├── lap_don.m                # Thuật toán tìm nghiệm bằng phương pháp Lặp đơn
-├── newton_raphson.m         # Thuật toán tìm nghiệm bằng phương pháp Newton-Raphson
-├── noi_suy_lagrange.m       # Thuật toán tìm đa thức nội suy Lagrange
-├── noi_suy_newton.m         # Thuật toán tìm đa thức nội suy Newton (tỷ sai phân)
-├── hoi_quy.m                # Hồi quy tuyến tính, hàm mũ, mũ cơ số e, logarit & tính R²
-├── dao_ham.m                # Tính đạo hàm số (Xấp xỉ tiến, lùi, trung tâm)
-├── tp_hinh_thang.m          # Tính tích phân số theo quy tắc Hình thang
-├── tp_simpson13.m           # Tính tích phân số theo quy tắc Simpson 1/3
-├── tp_simpson38.m           # Tính tích phân số theo quy tắc Simpson 3/8
-├── padd.m                   # Hàm phụ trợ cộng hai vector đa thức
-├── poly_to_str.m            # Hàm phụ trợ chuyển hệ số đa thức sang chuỗi hiển thị
-├── parse_ham.m              # Hàm phụ trợ chuyển chuỗi biểu thức thành function_handle
-├── parse_vec.m              # Hàm phụ trợ chuyển chuỗi số thành vector hàng
+├── src/                         # Thư mục chứa mã nguồn
+    ├── PhuongPhapTinhApp.m      # Tệp chạy chính (Khởi tạo giao diện 6 tab)
+    ├── chia_doi.m               # Thuật toán tìm nghiệm bằng phương pháp Chia đôi
+    ├── lap_don.m                # Thuật toán tìm nghiệm bằng phương pháp Lặp đơn
+    ├── newton_raphson.m         # Thuật toán tìm nghiệm bằng phương pháp Newton-Raphson
+    ├── noi_suy_lagrange.m       # Thuật toán tìm đa thức nội suy Lagrange
+    ├── noi_suy_newton.m         # Thuật toán tìm đa thức nội suy Newton (tỷ sai phân)
+    ├── hoi_quy.m                # Hồi quy tuyến tính, hàm mũ, mũ cơ số e, logarit & tính R²
+    ├── dao_ham.m                # Tính đạo hàm số (Xấp xỉ tiến, lùi, trung tâm)
+    ├── tp_hinh_thang.m          # Tính tích phân số theo quy tắc Hình thang
+    ├── tp_simpson13.m           # Tính tích phân số theo quy tắc Simpson 1/3
+    ├── tp_simpson38.m           # Tính tích phân số theo quy tắc Simpson 3/8
+    ├── padd.m                   # Hàm phụ trợ cộng hai vector đa thức
+    ├── poly_to_str.m            # Hàm phụ trợ chuyển hệ số đa thức sang chuỗi hiển thị
+    ├── parse_ham.m              # Hàm phụ trợ chuyển chuỗi biểu thức thành function_handle
+    ├── parse_vec.m              # Hàm phụ trợ chuyển chuỗi số thành vector hàng
 ├── README.md                # Tài liệu hướng dẫn sử dụng
-└── images/                  # [TẠO THƯ MỤC NÀY] Nơi lưu ảnh chụp màn hình minh họa
+└── images/                  # Nơi lưu ảnh chụp màn hình minh họa
     ├── 01_tab_nghiem.png
     ├── 02_tab_noisuy.png
     ├── 03_tab_hoiquy.png
@@ -62,7 +63,7 @@ PhuongPhapTinh_MATLAB/
   * Khoảng phân ly: `1 2` | Sai số: `1e-6`
   * Kết quả kỳ vọng: $x \approx 1.521379707$
 
-![Minh họa Phương pháp Chia đôi](images/01_tab_nghiem.png)
+![Minh họa Phương pháp Chia đôi](images/chia_doi.png)
 *(Vị trí đặt ảnh: `images/01_tab_nghiem.png`)*
 
 ---
