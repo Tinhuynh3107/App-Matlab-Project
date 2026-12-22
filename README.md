@@ -63,7 +63,7 @@ PhuongPhapTinh_MATLAB/
   * Khoảng phân ly: `1 2` | Sai số: `1e-6`
   * Kết quả kỳ vọng: $x \approx 1.521379707$
 
-![Minh họa Phương pháp Chia đôi](images/chia_doi.png)
+![Minh họa Phương pháp Chia đôi](image/chia_doi.png)
 *(Vị trí đặt ảnh: `images/01_tab_nghiem.png`)*
 
 ---
@@ -75,7 +75,7 @@ PhuongPhapTinh_MATLAB/
   * Giá trị cần nội suy: `3`
   * Kết quả kỳ vọng: Đa thức $P(x) = x^2$, giá trị tại $x = 3$ là `9`.
 
-![Minh họa Tab Nội suy](images/02_tab_noisuy.png)
+![Minh họa Tab Nội suy](image/02_tab_noisuy.png)
 *(Vị trí đặt ảnh: `images/02_tab_noisuy.png`)*
 
 ---
