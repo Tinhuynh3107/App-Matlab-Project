@@ -6,7 +6,6 @@
 
 ## 1. Cấu trúc thư mục dự án
 
-Toàn bộ các tệp mã nguồn cần được đặt **cùng một thư mục** để chương trình hoạt động chính xác. Khi chụp ảnh minh họa, bạn hãy tạo thêm thư mục `images/` ngang hàng với các tệp `.m` như sơ đồ dưới đây:
 
 ```text
 PhuongPhapTinh_MATLAB/
@@ -52,16 +51,13 @@ PhuongPhapTinh_MATLAB/
 
 ---
 
-## 3. Hướng dẫn chi tiết & Hình ảnh minh họa từng chức năng
-
-> **Hướng dẫn chèn ảnh:** Bạn hãy chạy thử từng tab trên MATLAB, chụp ảnh cửa sổ ứng dụng (có thể dùng phím tắt `Win + Shift + S` trên Windows hoặc `Cmd + Shift + 4` trên macOS), lưu vào thư mục `images/` theo đúng tên tệp gợi ý bên dưới. Ảnh sẽ tự động hiển thị trên GitHub/VS Code/Markdown Viewer.
+## 3. Hình ảnh minh họa từng chức năng
 
 ### 3.1. Tab Nghiệm (Tìm nghiệm gần đúng phương trình $f(x) = 0$)
 * **Chức năng:** Tìm nghiệm trên khoảng phân ly $[a, b]$ bằng 3 phương pháp: **Chia đôi**, **Lặp đơn**, và **Newton (tiếp tuyến)**. Vẽ đồ thị hàm số $y = f(x)$ và đánh dấu vị trí nghiệm tìm được.
 * **Dữ liệu chạy thử mẫu:**
   * Phương trình: `x^3 - x - 2`
   * Khoảng phân ly: `1 2` | Sai số: `1e-6`
-  * Kết quả kỳ vọng: $x \approx 1.521379707$
 * **Hình minh họa:**
   * *Phương pháp chia đôi*
   
@@ -81,7 +77,6 @@ PhuongPhapTinh_MATLAB/
 * **Dữ liệu chạy thử mẫu:**
   * Dữ liệu `x`: `1 2 4 5` | Dữ liệu `y`: `1 4 16 25`
   * Giá trị cần nội suy: `3`
-  * Kết quả kỳ vọng: Đa thức $P(x) = x^2$, giá trị tại $x = 3$ là `9`.
 * **Hình minh họa:**
   * *Nội suy Lagrange*
     ![Minh họa Tab Nội suy](image/noi_suy_lagrange.png)
@@ -95,7 +90,7 @@ PhuongPhapTinh_MATLAB/
 * **Chức năng:** Tìm phương trình hồi quy theo 4 mô hình (**Tuyến tính**, **Hàm mũ**, **Mũ cơ số $e$**, **Logarit**), tính hệ số xác định $R^2$ đánh giá độ phù hợp và dự đoán giá trị tại $x_q$.
 * **Dữ liệu chạy thử mẫu:**
   * Dữ liệu `x`: `1 2 3 4 5` | Dữ liệu `y`: `2.1 3.9 6.2 7.8 10.1`
-  * Phương pháp: `Tuyến tính` | Giá trị dự đoán: `6`
+  * Phương pháp: `Tuyến tính` 
 * **Hình minh họa**
   * *Hồi quy Tuyến tính*
     
@@ -121,7 +116,6 @@ PhuongPhapTinh_MATLAB/
   * Dữ liệu `x`: `0 0.5 1 1.5 2` | Dữ liệu `y`: `0 0.25 1 2.25 4`
   * Điểm cần tính: `1` | Sai số: `O(h^2)`
   * Phương pháp: `Xấp xỉ trung tâm`
-  * Kết quả kỳ vọng: \(f'(1) \approx 2\).
 * **Hình minh họa:**
   * *Phương pháp xấp xỉ tiến O(h)*
 
@@ -157,7 +151,6 @@ PhuongPhapTinh_MATLAB/
   * Hàm số: `x^2`
   * Cận tích phân: `0 3` | Số đoạn chia: `6`
   * Phương pháp: `Simpson 1/3`
-  * Kết quả kỳ vọng: \(I \approx 9\).
 * **Hình minh họa:**
   * *Phương pháp Hình thang*
 
