@@ -4,15 +4,7 @@
 
 ---
 
-## 1. Thông tin nhóm thực hiện
-
-* **Đề tài:** Xây dựng ứng dụng giải bài toán Phương pháp tính bằng MATLAB
-* **Thành viên & Phân công nhiệm vụ:**
-  1. **Đinh Văn Thuận** – MSSV: `24207106`
-  2. **Huỳnh Thiên Tín** – MSSV: `24207109`
----
-
-## 2. Cấu trúc thư mục dự án
+## 1. Cấu trúc thư mục dự án
 
 Toàn bộ các tệp mã nguồn cần được đặt **cùng một thư mục** để chương trình hoạt động chính xác. Khi chụp ảnh minh họa, bạn hãy tạo thêm thư mục `images/` ngang hàng với các tệp `.m` như sơ đồ dưới đây:
 
@@ -45,7 +37,7 @@ PhuongPhapTinh_MATLAB/
 
 ---
 
-## 3. Yêu cầu hệ thống & Hướng dẫn chạy chương trình
+## 2. Yêu cầu hệ thống & Hướng dẫn chạy chương trình
 
 * **Yêu cầu phần mềm:** MATLAB phiên bản **R2018b trở lên** (hỗ trợ đầy đủ `uifigure`, `uigridlayout`, `uitabgroup` và `uiaxes`). Không yêu cầu cài đặt thêm Toolbox ngoài.
 * **Các bước khởi chạy:**
@@ -59,23 +51,23 @@ PhuongPhapTinh_MATLAB/
 
 ---
 
-## 4. Hướng dẫn chi tiết & Hình ảnh minh họa từng chức năng
+## 3. Hướng dẫn chi tiết & Hình ảnh minh họa từng chức năng
 
 > **Hướng dẫn chèn ảnh:** Bạn hãy chạy thử từng tab trên MATLAB, chụp ảnh cửa sổ ứng dụng (có thể dùng phím tắt `Win + Shift + S` trên Windows hoặc `Cmd + Shift + 4` trên macOS), lưu vào thư mục `images/` theo đúng tên tệp gợi ý bên dưới. Ảnh sẽ tự động hiển thị trên GitHub/VS Code/Markdown Viewer.
 
-### 4.1. Tab Nghiệm (Tìm nghiệm gần đúng phương trình $f(x) = 0$)
+### 3.1. Tab Nghiệm (Tìm nghiệm gần đúng phương trình $f(x) = 0$)
 * **Chức năng:** Tìm nghiệm trên khoảng phân ly $[a, b]$ bằng 3 phương pháp: **Chia đôi**, **Lặp đơn**, và **Newton (tiếp tuyến)**. Vẽ đồ thị hàm số $y = f(x)$ và đánh dấu vị trí nghiệm tìm được.
 * **Dữ liệu chạy thử mẫu:**
   * Phương trình: `x^3 - x - 2`
   * Khoảng phân ly: `1 2` | Sai số: `1e-6`
   * Kết quả kỳ vọng: $x \approx 1.521379707$
 
-![Minh họa Tab Nghiệm](images/01_tab_nghiem.png)
+![Minh họa Phương pháp Chia đôi](images/01_tab_nghiem.png)
 *(Vị trí đặt ảnh: `images/01_tab_nghiem.png`)*
 
 ---
 
-### 4.2. Tab Nội suy (Nội suy đa thức)
+### 3.2. Tab Nội suy (Nội suy đa thức)
 * **Chức năng:** Xây dựng đa thức nội suy $P(x)$ đi qua tập điểm rời rạc $(x_i, y_i)$ bằng **Nội suy Newton** hoặc **Nội suy Lagrange**, đồng thời tính giá trị nội suy tại điểm $x_q$ bất kỳ.
 * **Dữ liệu chạy thử mẫu:**
   * Dữ liệu `x`: `1 2 4 5` | Dữ liệu `y`: `1 4 16 25`
@@ -87,7 +79,7 @@ PhuongPhapTinh_MATLAB/
 
 ---
 
-### 4.3. Tab Hồi quy (Khớp đường cong thực nghiệm)
+### 3.3. Tab Hồi quy (Khớp đường cong thực nghiệm)
 * **Chức năng:** Tìm phương trình hồi quy theo 4 mô hình (**Tuyến tính**, **Hàm mũ**, **Mũ cơ số $e$**, **Logarit**), tính hệ số xác định $R^2$ đánh giá độ phù hợp và dự đoán giá trị tại $x_q$.
 * **Dữ liệu chạy thử mẫu:**
   * Dữ liệu `x`: `1 2 3 4 5` | Dữ liệu `y`: `2.1 3.9 6.2 7.8 10.1`
@@ -98,7 +90,7 @@ PhuongPhapTinh_MATLAB/
 
 ---
 
-### 4.4. Tab Đạo hàm (Tính gần đúng đạo hàm cấp 1)
+### 3.4. Tab Đạo hàm (Tính gần đúng đạo hàm cấp 1)
 * **Chức năng:** Tính $f'(x_0)$ từ bảng số liệu rời rạc hoặc từ biểu thức hàm số nhập trực tiếp theo 3 công thức (**Xấp xỉ tiến**, **Xấp xỉ lùi**, **Xấp xỉ trung tâm**) với bậc sai số $O(h)$ hoặc $O(h^2)$.
 * **Dữ liệu chạy thử mẫu:**
   * Dữ liệu `x`: `0 0.5 1 1.5 2` | Dữ liệu `y`: `0 0.25 1 2.25 4`
@@ -110,7 +102,7 @@ PhuongPhapTinh_MATLAB/
 
 ---
 
-### 4.5. Tab Tích phân (Tính gần đúng tích phân xác định)
+### 3.5. Tab Tích phân (Tính gần đúng tích phân xác định)
 * **Chức năng:** Tính tích phân $\int_a^b f(x)\,dx$ từ hàm số (nhập cận $[a, b]$ và số đoạn chia $N$) hoặc từ bảng dữ liệu $(x, y)$ theo 3 quy tắc: **Hình thang**, **Simpson 1/3** ($N$ chẵn), và **Simpson 3/8** ($N$ chia hết cho 3). Vẽ vùng diện tích tích phân trực quan.
 * **Dữ liệu chạy thử mẫu:**
   * Hàm số: `x^2` | Cận `[a b]`: `0 3` | Số đoạn `N`: `6`
@@ -122,7 +114,7 @@ PhuongPhapTinh_MATLAB/
 
 ---
 
-### 4.6. Tab Giới thiệu nhóm
+### 3.6. Tab Giới thiệu nhóm
 * **Chức năng:** Hiển thị thông tin đề tài, danh sách thành viên thực hiện và tóm tắt các chức năng của phần mềm.
 
 ![Minh họa Tab Giới thiệu nhóm](images/06_tab_gioithieu.png)
@@ -130,7 +122,7 @@ PhuongPhapTinh_MATLAB/
 
 ---
 
-## 5. Quy tắc nhập liệu cần lưu ý
+## 4. Quy tắc nhập liệu cần lưu ý
 
 1. **Nhập biểu thức hàm số:** Dùng biến độc lập là `x`, hỗ trợ đầy đủ các hàm toán học chuẩn của MATLAB như `sin(x)`, `cos(x)`, `exp(x)`, `log(x)` (logarit tự nhiên $\ln x$), `sqrt(x)`, `abs(x)`. Người dùng có thể viết phép nhân/lũy thừa thông thường (`x^3 - 2*x`), chương trình sẽ tự động chuyển đổi sang phép toán mảng (`.^`, `.*`, `./`).
 2. **Nhập dãy số liệu (`x`, `y`, cận `[a b]`):** Các số có thể cách nhau bởi **dấu cách** (`1 2 3 4`), **dấu phẩy** (`1, 2, 3, 4`) hoặc đặt trong ngoặc vuông (`[1 2 3 4]`).
