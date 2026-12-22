@@ -62,13 +62,18 @@ PhuongPhapTinh_MATLAB/
   * Phương trình: `x^3 - x - 2`
   * Khoảng phân ly: `1 2` | Sai số: `1e-6`
   * Kết quả kỳ vọng: $x \approx 1.521379707$
-* **Hình minh họa**
-* *Phương pháp chia đôi*
-![Minh họa Phương pháp Chia đôi](image/chia_doi.png)
+* **Hình minh họa:**
+  * *Phương pháp chia đôi*
+  
+    ![Minh họa Phương pháp Chia đôi](image/chia_doi.png)
 
-* *Phương pháp Lặp đơn*
+  * *Phương pháp Lặp đơn*
+  
+    ![Minh họa Phương pháp Chia đôi](image/lap.png)
 
-* *Phương pháp Newton*
+  * *Phương pháp Newton*
+
+    ![Minh họa Phương pháp Chia đôi](image/newton(tiep_tuyen).png)
 ---
 
 ### 3.2. Tab Nội suy (Nội suy đa thức)
@@ -77,9 +82,12 @@ PhuongPhapTinh_MATLAB/
   * Dữ liệu `x`: `1 2 4 5` | Dữ liệu `y`: `1 4 16 25`
   * Giá trị cần nội suy: `3`
   * Kết quả kỳ vọng: Đa thức $P(x) = x^2$, giá trị tại $x = 3$ là `9`.
+* **Hình minh họa:**
+  * *Nội suy Lagrange*
+    ![Minh họa Tab Nội suy](image/noi_suy_lagrange.png)
 
-![Minh họa Tab Nội suy](image/02_tab_noisuy.png)
-*(Vị trí đặt ảnh: `images/02_tab_noisuy.png`)*
+  * *Nội suy Newton*
+    ![Minh họa Tab Nội suy](image/noi_suy_newton.png)
 
 ---
 
@@ -88,49 +96,101 @@ PhuongPhapTinh_MATLAB/
 * **Dữ liệu chạy thử mẫu:**
   * Dữ liệu `x`: `1 2 3 4 5` | Dữ liệu `y`: `2.1 3.9 6.2 7.8 10.1`
   * Phương pháp: `Tuyến tính` | Giá trị dự đoán: `6`
+* **Hình minh họa**
+  * *Hồi quy Tuyến tính*
+    
+    ![Minh họa Tab Hồi quy](image/hoi_quy_tuyen_tinh.png)
 
-![Minh họa Tab Hồi quy](images/03_tab_hoiquy.png)
-*(Vị trí đặt ảnh: `images/03_tab_hoiquy.png`)*
-
+  * *Hồi quy Hàm mũ*
+ 
+    ![Minh họa Tab Hồi quy](image/hoi_quy_ham_mu.png)
+ 
+  * *Hồi quy Hàm mũ cơ số e*
+ 
+    ![Minh họa Tab Hồi quy](image/hoi_quy_mu_e.png)
+ 
+  * *Hồi quy Hàm logarit*
+ 
+    ![Minh họa Tab Hồi quy](image/hoi_quy_logarit.png)
 ---
 
 ### 3.4. Tab Đạo hàm (Tính gần đúng đạo hàm cấp 1)
-* **Chức năng:** Tính $f'(x_0)$ từ bảng số liệu rời rạc hoặc từ biểu thức hàm số nhập trực tiếp theo 3 công thức (**Xấp xỉ tiến**, **Xấp xỉ lùi**, **Xấp xỉ trung tâm**) với bậc sai số $O(h)$ hoặc $O(h^2)$.
+
+* **Chức năng:** Tính gần đúng đạo hàm cấp 1 \(f'(x_0)\) từ bảng số liệu rời rạc hoặc biểu thức hàm số bằng 3 phương pháp: **Xấp xỉ tiến**, **Xấp xỉ lùi** và **Xấp xỉ trung tâm**. Hỗ trợ các công thức có bậc sai số \(O(h)\) và \(O(h^2)\).
 * **Dữ liệu chạy thử mẫu:**
   * Dữ liệu `x`: `0 0.5 1 1.5 2` | Dữ liệu `y`: `0 0.25 1 2.25 4`
-  * Điểm cần tính: `1` | Sai số: `O(h^2)` | Phương pháp: `Xấp xỉ trung tâm`
-  * Kết quả kỳ vọng: $f'(1) \approx 2$
+  * Điểm cần tính: `1` | Sai số: `O(h^2)`
+  * Phương pháp: `Xấp xỉ trung tâm`
+  * Kết quả kỳ vọng: \(f'(1) \approx 2\).
+* **Hình minh họa:**
+  * *Phương pháp xấp xỉ tiến O(h)*
 
-![Minh họa Tab Đạo hàm](images/04_tab_daoham.png)
-*(Vị trí đặt ảnh: `images/04_tab_daoham.png`)*
+    ![Minh họa Phương pháp xấp xỉ tiến](image/xap_xi_tien_O(h).png)
+   
+  * *Phương pháp xấp xỉ tiến O(h2)*
+
+    ![Minh họa Phương pháp xấp xỉ tiến](image/xap_xi_tien_O(h2).png)
+
+  * *Phương pháp xấp xỉ lùi O(h)*
+
+    ![Minh họa Phương pháp xấp xỉ lùi](image/xap_xi_lui_O(h).png)
+ 
+  * *Phương pháp xấp xỉ lùi O(h2)*
+
+    ![Minh họa Phương pháp xấp xỉ lùi](image/xap_xi_lui_O(h2).png)
+
+  * *Phương pháp xấp xỉ trung tâm O(h)*
+
+    ![Minh họa Phương pháp xấp xỉ trung tâm](image/xap_xi_trung_tam_O(h).png)
+ 
+  * *Phương pháp xấp xỉ trung tâm O(h2)*
+
+    ![Minh họa Phương pháp xấp xỉ trung tâm](image/xap_xi_trung_tam_O(h2).png)
+
 
 ---
 
 ### 3.5. Tab Tích phân (Tính gần đúng tích phân xác định)
-* **Chức năng:** Tính tích phân $\int_a^b f(x)\,dx$ từ hàm số (nhập cận $[a, b]$ và số đoạn chia $N$) hoặc từ bảng dữ liệu $(x, y)$ theo 3 quy tắc: **Hình thang**, **Simpson 1/3** ($N$ chẵn), và **Simpson 3/8** ($N$ chia hết cho 3). Vẽ vùng diện tích tích phân trực quan.
+
+* **Chức năng:** Tính gần đúng tích phân \(\int_a^b f(x)\,dx\) từ biểu thức hàm số hoặc bảng dữ liệu rời rạc bằng 3 phương pháp: **Hình thang**, **Simpson 1/3** và **Simpson 3/8**. Hỗ trợ nhập cận tích phân, số đoạn chia và trực quan hóa vùng diện tích tích phân trên đồ thị.
 * **Dữ liệu chạy thử mẫu:**
-  * Hàm số: `x^2` | Cận `[a b]`: `0 3` | Số đoạn `N`: `6`
+  * Hàm số: `x^2`
+  * Cận tích phân: `0 3` | Số đoạn chia: `6`
   * Phương pháp: `Simpson 1/3`
-  * Kết quả kỳ vọng: $I \approx 9$
+  * Kết quả kỳ vọng: \(I \approx 9\).
+* **Hình minh họa:**
+  * *Phương pháp Hình thang*
 
-![Minh họa Tab Tích phân](images/05_tab_tichphan.png)
-*(Vị trí đặt ảnh: `images/05_tab_tichphan.png`)*
+    ![Minh họa Phương pháp Hình thang](image/tp_hinh_thang.png)
+
+  * *Phương pháp Simpson 1/3*
+
+    ![Minh họa Phương pháp Simpson 1/3](image/tp_simpson13.png)
+
+  * *Phương pháp Simpson 3/8*
+
+    ![Minh họa Phương pháp Simpson 3/8](image/tp_simpson38.png)
 
 ---
 
-### 3.6. Tab Giới thiệu nhóm
-* **Chức năng:** Hiển thị thông tin đề tài, danh sách thành viên thực hiện và tóm tắt các chức năng của phần mềm.
-
-![Minh họa Tab Giới thiệu nhóm](images/06_tab_gioithieu.png)
-*(Vị trí đặt ảnh: `images/06_tab_gioithieu.png`)*
-
----
 
 ## 4. Quy tắc nhập liệu cần lưu ý
 
-1. **Nhập biểu thức hàm số:** Dùng biến độc lập là `x`, hỗ trợ đầy đủ các hàm toán học chuẩn của MATLAB như `sin(x)`, `cos(x)`, `exp(x)`, `log(x)` (logarit tự nhiên $\ln x$), `sqrt(x)`, `abs(x)`. Người dùng có thể viết phép nhân/lũy thừa thông thường (`x^3 - 2*x`), chương trình sẽ tự động chuyển đổi sang phép toán mảng (`.^`, `.*`, `./`).
-2. **Nhập dãy số liệu (`x`, `y`, cận `[a b]`):** Các số có thể cách nhau bởi **dấu cách** (`1 2 3 4`), **dấu phẩy** (`1, 2, 3, 4`) hoặc đặt trong ngoặc vuông (`[1 2 3 4]`).
+1. **Nhập biểu thức hàm số:**
+   * Sử dụng biến độc lập `x`.
+   * Hỗ trợ các hàm toán học chuẩn của MATLAB như `sin(x)`, `cos(x)`, `exp(x)`, `log(x)`, `sqrt(x)`, `abs(x)`.
+   * Hàm `log(x)` tương ứng với logarit tự nhiên \(\ln x\).
+   * Có thể nhập biểu thức theo cú pháp thông thường, ví dụ: `x^3 - 2*x`. Chương trình sẽ tự động chuyển đổi sang phép toán mảng (`.^`, `.*`, `./`).
+
+2. **Nhập dãy số liệu:**
+   * Áp dụng cho dữ liệu `x`, `y` và cận tích phân `[a b]`.
+   * Các phần tử có thể được phân cách bằng dấu cách (`1 2 3 4`), dấu phẩy (`1, 2, 3, 4`) hoặc đặt trong ngoặc vuông (`[1 2 3 4]`).
+
 3. **Điều kiện dữ liệu:**
-   * Phương pháp **Chia đôi** yêu cầu $f(a)$ và $f(b)$ trái dấu.
-   * Các mô hình hồi quy **Hàm mũ**, **Mũ $e$**, **Logarit** yêu cầu dữ liệu đầu vào phải dương ($> 0$) để thực hiện phép biến đổi $\ln$.
-   * Khi tính **Đạo hàm** từ bảng dữ liệu $(x, y)$, giá trị $x_0$ và các điểm lân cận ($x_0 \pm h$, $x_0 \pm 2h$) phải tồn tại trong bảng dữ liệu đã nhập.
+   * **Phương pháp Chia đôi:** Hai giá trị \(f(a)\) và \(f(b)\) phải trái dấu.
+   * **Hồi quy Hàm mũ và Mũ cơ số \(e\):** Dữ liệu \(y\) phải dương để thực hiện phép biến đổi logarit.
+   * **Hồi quy Logarit:** Dữ liệu \(x\) phải dương.
+   * **Đạo hàm số:** Khi tính từ bảng dữ liệu, các điểm lân cận cần thiết cho công thức xấp xỉ phải tồn tại trong bảng dữ liệu đã nhập.
+   * **Tích phân Simpson 1/3:** Số đoạn chia \(N\) phải là số chẵn.
+   * **Tích phân Simpson 3/8:** Số đoạn chia \(N\) phải chia hết cho 3.
+   * **Nội suy và Hồi quy:** Số lượng phần tử của hai dãy dữ liệu `x` và `y` phải bằng nhau.
