@@ -62,10 +62,13 @@ PhuongPhapTinh_MATLAB/
   * Phương trình: `x^3 - x - 2`
   * Khoảng phân ly: `1 2` | Sai số: `1e-6`
   * Kết quả kỳ vọng: $x \approx 1.521379707$
-
+* **Hình minh họa**
+* *Phương pháp chia đôi*
 ![Minh họa Phương pháp Chia đôi](image/chia_doi.png)
-*(Vị trí đặt ảnh: `images/01_tab_nghiem.png`)*
 
+* *Phương pháp Lặp đơn*
+
+* *Phương pháp Newton*
 ---
 
 ### 3.2. Tab Nội suy (Nội suy đa thức)
